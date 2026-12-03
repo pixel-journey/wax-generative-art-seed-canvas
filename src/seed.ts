@@ -100,6 +100,16 @@ export function shapeCount(params: ArtParams): number {
   return params.rings + params.spokes;
 }
 
+/** Circle shapes only (one per ring). */
+export function circleCount(params: ArtParams): number {
+  return params.rings;
+}
+
+/** Line shapes only (one per spoke). */
+export function lineCount(params: ArtParams): number {
+  return params.spokes;
+}
+
 export interface PaintContext {
   clear(color: string): void;
   circle(x: number, y: number, r: number, stroke: string, width: number): void;
