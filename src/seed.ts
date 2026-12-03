@@ -95,6 +95,11 @@ export function sceneFromParams(params: ArtParams, size: number): SceneShape[] {
   return shapes;
 }
 
+/** Circles plus spokes. Matches sceneFromParams length. */
+export function shapeCount(params: ArtParams): number {
+  return params.rings + params.spokes;
+}
+
 export interface PaintContext {
   clear(color: string): void;
   circle(x: number, y: number, r: number, stroke: string, width: number): void;
