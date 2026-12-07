@@ -115,6 +115,11 @@ export function isDenseScene(params: ArtParams): boolean {
   return shapeCount(params) >= 20;
 }
 
+/** True when rings + spokes is under 20. */
+export function isSparseScene(params: ArtParams): boolean {
+  return shapeCount(params) < 20;
+}
+
 export interface PaintContext {
   clear(color: string): void;
   circle(x: number, y: number, r: number, stroke: string, width: number): void;
