@@ -120,6 +120,11 @@ export function isSparseScene(params: ArtParams): boolean {
   return shapeCount(params) < 20;
 }
 
+/** True when rings hits the educational ceiling (4 + 8 = 12). */
+export function isMaxRings(params: ArtParams): boolean {
+  return params.rings === 12;
+}
+
 export interface PaintContext {
   clear(color: string): void;
   circle(x: number, y: number, r: number, stroke: string, width: number): void;
