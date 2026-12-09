@@ -125,6 +125,11 @@ export function isMaxRings(params: ArtParams): boolean {
   return params.rings === 12;
 }
 
+/** True when spokes hits the educational ceiling (5 + 11 = 16). No Math.random. */
+export function isMaxSpokes(params: ArtParams): boolean {
+  return params.spokes === 16;
+}
+
 export interface PaintContext {
   clear(color: string): void;
   circle(x: number, y: number, r: number, stroke: string, width: number): void;
